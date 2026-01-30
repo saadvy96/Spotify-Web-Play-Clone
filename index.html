@@ -5,229 +5,131 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spotify</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
-    <header>
-        <div class="navbar">
-            <div class="navlogo">
-                <div class="logo"></div>
+
+<header>
+    <div class="navbar">
+        <div class="navlogo"><div class="logo"></div></div>
+        <div class="navhome"><div class="navhomelogo"></div></div>
+
+        <div class="navsearch">
+            <div class="navsearchicon">
+                <i class="fa-solid fa-magnifying-glass"></i>
             </div>
-            <div class="navhome">
-                <div class="navhomelogo"></div>
-            </div>
-            <div class="navsearch">
-                <div class="navsearchicon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-                <input type="text" placeholder=" What do you want to play?" class="navsearchinput">
-            </div>
-            <div class="nav-premium">Explore Premium</div>
-            <div class="navinstall"><i class="fa-regular fa-circle-down"></i> Install App</div>
-            <div class="navbell"><i class="fa-regular fa-bell"></i></div>
-            <div class="navfreinds"><i class="fa-solid fa-people-group"></i></div>
-            <div class="navpfp">S</div>
-        </div>
-    </header>
-
-    <aside class="sidebar">
-        <div class="sidebarheader">
-            <a href="#">Your Library</a>
-            <button type="button" class="createbutton"><i class="fa-solid fa-plus"></i> Create</button>
-            <button type="button" class="expandbutton"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
-        </div>
-        <div class="sidebaraction">
-            <button type="button" class="buttongen">Playlists</button>
-            <button type="button" class="buttongen">Artist</button>
-            <button type="button" class="buttongen">Albums</button>
-        </div>
-        <div class="sidebarsearch">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <div class="sidebarsearch2">Recents <i class="fa-solid fa-list-ul"></i></div>
-        </div>
-        <div class="sidebarlibrary">
-            <ul>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="liked-songs.jpg" alt="Liked Songs">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Liked Songs</p>
-                            <p class="subtitles"><i class="fa-solid fa-thumbtack"></i> Playlist 19 songs</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="alif-laila.jpg" alt="Alif Laila">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Alif Laila</p>
-                            <p class="subtitles">Album | Farhan Khan</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="kaura.jpg" alt="Kaura(Aura of Kaur)">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Kaura (Aura of Kaur)</p>
-                            <p class="subtitles">Album | Rashmeet Kaur</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="f1.jpg" alt="F1 The Album">
-                        </div>
-                        <div class="librarytitles">
-                            <p>F1 The Album</p>
-                            <p class="subtitles">Album | F1</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="coke-studio.jpg" alt="Coke Studio">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Coke Studio</p>
-                            <p class="subtitles">Album | Coke Studio</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="jogging.jpg" alt="Jogging Tracks">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Jogging Tracks</p>
-                            <p class="subtitles">Playlist | 21 songs</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="music-mix.jpg" alt="Music Mix">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Music Mix</p>
-                            <p class="subtitles">Playlist | 25 songs</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="old-mixes.jpg" alt="Old Mixes">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Old Mixes</p>
-                            <p class="subtitles">Playlist | 18 songs</p>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="library1">
-                        <div class="libraryimage">
-                            <img src="party-music.jpg" alt="Party Music">
-                        </div>
-                        <div class="librarytitles">
-                            <p>Party Music</p>
-                            <p class="subtitles">Playlist | 12 songs</p>
-                        </div>
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </aside>
-
-    <div class="maincontent">
-        <div class="maincontentaction">
-            <button type="button" class="buttongen">All</button>
-            <button type="button" class="buttongen">Music</button>
-            <button type="button" class="buttongen">Podcast</button>
-        </div>
-        <div class="artistgrid">
-            <div class="artist"><img src="talha-anjum.jpg"><p>Talha Anjum</p></div>
-            <div class="artist"><img src="talwiinder.jpg"><p>Talwiinder</p></div>
-            <div class="artist"><img src="farhan-khan.jpg"><p>Farhan Khan</p></div>
-            <div class="artist"><img src="rashmeet-kaur.jpg"><p>Rashmeet Kaur</p></div>
-            <div class="artist"><img src="aleemrk.jpg"><p>Aleemrk</p></div>
-            <div class="artist"><img src="arijit-singh.jpg"><p>Arijit Singh</p></div>
+            <input type="text" placeholder="What do you want to play?" class="navsearchinput">
         </div>
 
-        <div class="madefor">
-            <div class="madefor1">
-                Made For
-                <p>Mohammad Saad</p>
-            </div>
-            <div class="madefor2">
-                <a href="#" class="showall">Show All</a>
-            </div>
+        <div class="nav-premium">Explore Premium</div>
+        <div class="navinstall">
+            <i class="fa-regular fa-circle-down"></i> Install App
         </div>
+        <div class="navbell"><i class="fa-regular fa-bell"></i></div>
+        <div class="navfreinds"><i class="fa-solid fa-people-group"></i></div>
+        <div class="navpfp">S</div>
+    </div>
+</header>
 
-        <div class="artistalbums">
-            <div class="albums"><img src="music-mix.jpg"><p>Music Mixes (Varios artists)</p></div>
-            <div class="albums"><img src="rockmix.jpg"><p>Rock Mixes (Varios artists)</p></div>
-            <div class="albums"><img src="love.jpg"><p>Romantic Mixes (Various artists)</p></div>
-            <div class="albums"><img src="bollywood.jpg"><p>Bollywood Mixes (Varios artists)</p></div>
-            <div class="albums"><img src="hollywood.jpg"><p>Hollywood Romantic Mixes (Varios artists)</p></div>
-        </div>
-
-        <div class="discover">
-            <div class="discover1"><p>Discover picks for you</p></div>
-            <div class="madefor2"><a href="#" class="showall">Show All</a></div>
-        </div>
-
-        <div class="discoveralbums">
-            <div class="albums"><img src="d1.jpg"><p>Rock Album</p></div>
-            <div class="albums"><img src="d2.jpg"><p>Nanchaku</p></div>
-            <div class="albums"><img src="d3.jpg"><p>Time Will Tell</p></div>
-            <div class="albums"><img src="d4.jpg"><p>DHH</p></div>
-            <div class="albums"><img src="d5.jpg"><p>We Big</p></div>
-        </div>
+<aside class="sidebar">
+    <div class="sidebarheader">
+        <a href="#">Your Library</a>
+        <button class="createbutton"><i class="fa-solid fa-plus"></i> Create</button>
+        <button class="expandbutton"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></button>
     </div>
 
-    <footer class="player">
-        <div class="player-left">
-            <img src="liked-songs.jpg" alt="Song cover">
-            <div class="song-info">
-                <p class="song-name">Liked Songs</p>
-                <p class="artist-name">Mohammad Saad</p>
-            </div>
-            <i class="fa-regular fa-heart"></i>
-        </div>
+    <div class="sidebaraction">
+        <button class="buttongen">Playlists</button>
+        <button class="buttongen">Artist</button>
+        <button class="buttongen">Albums</button>
+    </div>
 
-        <div class="player-center">
-            <div class="controls">
-                <i class="fa-solid fa-shuffle"></i>
-                <i class="fa-solid fa-backward-step"></i>
-                <i class="fa-solid fa-circle-play play-btn"></i>
-                <i class="fa-solid fa-forward-step"></i>
-                <i class="fa-solid fa-repeat"></i>
+    <ul class="sidebarlibrary">
+        <li>
+            <div class="library1">
+                <div class="libraryimage">
+                    <img src="liked-songs.jpg" alt="Liked Songs">
+                </div>
+                <div class="librarytitles">
+                    <p>Liked Songs</p>
+                    <p class="subtitles"><i class="fa-solid fa-thumbtack"></i> Playlist · 19 songs</p>
+                </div>
             </div>
-            <div class="progress">
-                <span>0:42</span>
-                <div class="progress-bar"><div class="progress-filled"></div></div>
-                <span>3:12</span>
-            </div>
-        </div>
+        </li>
 
-        <div class="player-right">
-            <i class="fa-solid fa-list"></i>
-            <i class="fa-solid fa-computer"></i>
-            <i class="fa-solid fa-volume-high"></i>
-            <div class="volume-bar"><div class="volume-filled"></div></div>
+        <li>
+            <div class="library1">
+                <div class="libraryimage">
+                    <img src="alif-laila.jpg" alt="Alif Laila">
+                </div>
+                <div class="librarytitles">
+                    <p>Alif Laila</p>
+                    <p class="subtitles">Album · Farhan Khan</p>
+                </div>
+            </div>
+        </li>
+
+        <li>
+            <div class="library1">
+                <div class="libraryimage">
+                    <img src="kaura.jpg" alt="Kaura">
+                </div>
+                <div class="librarytitles">
+                    <p>Kaura (Aura of Kaur)</p>
+                    <p class="subtitles">Album · Rashmeet Kaur</p>
+                </div>
+            </div>
+        </li>
+
+        <li>
+            <div class="library1">
+                <div class="libraryimage">
+                    <img src="f1.jpg" alt="F1">
+                </div>
+                <div class="librarytitles">
+                    <p>F1 The Album</p>
+                    <p class="subtitles">Album · F1</p>
+                </div>
+            </div>
+        </li>
+
+        <li>
+            <div class="library1">
+                <div class="libraryimage">
+                    <img src="coke-studio.jpg" alt="Coke Studio">
+                </div>
+                <div class="librarytitles">
+                    <p>Coke Studio</p>
+                    <p class="subtitles">Album · Coke Studio</p>
+                </div>
+            </div>
+        </li>
+    </ul>
+</aside>
+
+<div class="maincontent">
+    <div class="artistgrid">
+        <div class="artist"><img src="talha-anjum.jpg"><p>Talha Anjum</p></div>
+        <div class="artist"><img src="talwiinder.jpg"><p>Talwiinder</p></div>
+        <div class="artist"><img src="farhan-khan.jpg"><p>Farhan Khan</p></div>
+        <div class="artist"><img src="rashmeet-kaur.jpg"><p>Rashmeet Kaur</p></div>
+        <div class="artist"><img src="aleemrk.jpg"><p>Aleemrk</p></div>
+        <div class="artist"><img src="arijit-singh.jpg"><p>Arijit Singh</p></div>
+    </div>
+</div>
+
+<footer class="player">
+    <div class="player-left">
+        <img src="liked-songs.jpg" alt="cover">
+        <div class="song-info">
+            <p class="song-name">Liked Songs</p>
+            <p class="artist-name">Mohammad Saad</p>
         </div>
-    </footer>
+        <i class="fa-regular fa-heart"></i>
+    </div>
+</footer>
+
 </body>
 </html>
